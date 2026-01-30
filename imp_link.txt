@@ -1,0 +1,3 @@
+EDIT-COURSE :- http://localhost:5173/account/courses/edit/12
+
+CREATE COURSE:- http://localhost:5173/account/courses/create
